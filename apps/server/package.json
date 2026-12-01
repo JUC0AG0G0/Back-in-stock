@@ -20,7 +20,7 @@
     "@back-in-stock/plugin-notifier-telegram": "workspace:*",
     "@back-in-stock/plugin-sdk": "workspace:*",
     "@back-in-stock/plugin-source-fanatec": "workspace:*",
-    "@fastify/static": "^10.1.12",
+    "@fastify/static": "^11.0.0",
     "@fastify/swagger": "^9.9.5",
     "@fastify/swagger-ui": "^6.1.5",
     "better-sqlite3": "^13.2.0",
