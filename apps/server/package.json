@@ -21,16 +21,16 @@
     "@back-in-stock/plugin-sdk": "workspace:*",
     "@back-in-stock/plugin-source-fanatec": "workspace:*",
     "@fastify/static": "^11.0.0",
-    "@fastify/swagger": "^9.9.5",
+    "@fastify/swagger": "^9.10.0",
     "@fastify/swagger-ui": "^6.1.5",
     "better-sqlite3": "^13.2.0",
     "drizzle-orm": "^0.45.4",
     "fastify": "^5.12.8",
-    "i18next": "^27.2.9"
+    "i18next": "^27.2.11"
   },
   "devDependencies": {
     "@types/better-sqlite3": "^9.6.0",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "drizzle-kit": "^0.31.11",
     "tsx": "^4.23.15"
   }
